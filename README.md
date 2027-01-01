@@ -10,6 +10,16 @@ BlenderAgent is a technical research project exploring how specialized AI agent 
 
 Selected visual evidence from historical BlenderAgent experiments. Results are scoped to individual studies; proprietary skills and production implementations are not distributed.
 
+## Video demonstration
+
+Selected recordings and visual evidence of procedural modeling, adaptive topology, materials, animation research and AI-assisted workflows. Historical validation remains scoped to each experiment.
+
+[**Download horizontal demonstration (16:9)**](https://github.com/gyovera-techart/blender-agent/releases/download/portfolio-2027.01/BlenderAgent_Portfolio_16x9.mp4) · [Download vertical demonstration (9:16)](https://github.com/gyovera-techart/blender-agent/releases/download/portfolio-2027.01/BlenderAgent_Portfolio_9x16.mp4)
+
+[View portfolio release](https://github.com/gyovera-techart/blender-agent/releases/tag/portfolio-2027.01)
+
+Produced by Vertex AI Studio.
+
 ## Technical case studies
 
 | Area | Historical evidence |
