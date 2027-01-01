@@ -6,7 +6,9 @@ BlenderAgent is a technical research project exploring how specialized AI agent 
 
 ## Showcase
 
-The approved visual showcase is prepared for upload. This repository is currently a private consolidation workspace.
+![BlenderAgent technical portfolio showcase](blenderagent-showcase.png)
+
+Selected visual evidence from historical BlenderAgent experiments. Results are scoped to individual studies; proprietary skills and production implementations are not distributed.
 
 ## Technical case studies
 
