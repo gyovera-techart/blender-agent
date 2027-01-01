@@ -26,7 +26,7 @@ See [Architecture](ARCHITECTURE.md), [Validation](VALIDATION.md) and [Changelog]
 
 ## Scope and limitations
 
-This is not a turnkey autonomous agent or a commercial product. Historical results are scoped to individual experiments; technical success does not imply artistic approval. Source scripts and reproducible examples are undergoing review. External models, rigs, production assets and private configuration are not distributed. No new runtime tests are claimed.
+This is not a turnkey autonomous agent or a commercial product. Historical results are scoped to individual experiments; technical success does not imply artistic approval. Only independently authored, simplified demonstrations are intended for inclusion. Complete skills, master prompts and proprietary production algorithms remain private. See the [publication policy](PUBLICATION_POLICY.md). External models, rigs, production assets and private configuration are not distributed. No new runtime tests are claimed.
 
 ## License
 
