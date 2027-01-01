@@ -1,2 +1,33 @@
-# blender-agent
-AI-assisted Blender production workflows, combining specialized agent skills, Python automation, procedural modeling, topology validation and human-in-the-loop supervision.
+# BlenderAgent
+
+**AI-assisted 3D production workflows with human-in-the-loop supervision.**
+
+BlenderAgent is a technical research project exploring how specialized AI agent skills, Python automation and Blender's native tools can support 3D production. It combines procedural modeling, adaptive retopology, material development, character animation and local AI tool integration.
+
+## Showcase
+
+The approved visual showcase is prepared for upload. This repository is currently a private consolidation workspace.
+
+## Technical case studies
+
+| Area | Historical evidence |
+|---|---|
+| Procedural modeling | Editable chain and fence generators; terrain and vegetation distribution |
+| Retopology | Python/BMesh experiments and adaptive topology validation |
+| Materials | MAT-001 procedural sand material iterations |
+| Animation | Evaluated animation curves and limited technical walk-cycle validation |
+| Agent integration | OpenWebUI tool-call bridge experiments |
+
+## Workflow
+
+Human direction → planning → specialized skills → Blender execution → technical validation → human review and iteration.
+
+See [Architecture](ARCHITECTURE.md), [Validation](VALIDATION.md) and [Changelog](CHANGELOG.md).
+
+## Scope and limitations
+
+This is not a turnkey autonomous agent or a commercial product. Historical results are scoped to individual experiments; technical success does not imply artistic approval. Source scripts and reproducible examples are undergoing review. External models, rigs, production assets and private configuration are not distributed. No new runtime tests are claimed.
+
+## License
+
+Pending owner approval. No open-source license has been granted.
