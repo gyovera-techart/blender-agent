@@ -18,6 +18,15 @@ The approved visual showcase is prepared for upload. This repository is currentl
 | Animation | Evaluated animation curves and limited technical walk-cycle validation |
 | Agent integration | OpenWebUI tool-call bridge experiments |
 
+Read the [case studies](docs/CASE_STUDIES.md) and [capability overview](docs/CAPABILITIES.md).
+
+## Independent demonstrations
+
+- [Mesh summary](examples/mesh_summary.py): read-only polygon statistics.
+- [Parametric layout](examples/parametric_layout.py): simple point distribution with input validation.
+
+These are independent educational examples, not the original studio implementations. Blender integration testing is pending.
+
 ## Workflow
 
 Human direction → planning → specialized skills → Blender execution → technical validation → human review and iteration.
