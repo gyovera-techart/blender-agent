@@ -41,4 +41,4 @@ This is not a turnkey autonomous agent or a commercial product. Historical resul
 
 ## License
 
-Pending owner approval. No open-source license has been granted.
+Copyright © 2027 Gianfranco Yovera. All rights reserved in original material. This repository is presented for portfolio and evaluation purposes. No open-source license is granted. Third-party material remains subject to its respective rights and licenses.
