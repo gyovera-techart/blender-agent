@@ -15,4 +15,6 @@ Historical results, not independently rerun in this repository.
 
 GO/PASS refers only to the recorded scope. PARTIAL denotes incomplete validation; FAIL denotes unmet criteria; HOLD denotes blocked or deferred work. Artistic approval is separate from technical validation.
 
-No new runtime tests are claimed. Evidence provenance and publication rights must be checked before release.
+## Portfolio demonstration tests
+
+The pure Python polygon-counting function was tested locally using equivalent source and two synthetic fixtures (mixed polygon sizes and empty mesh): 2/2 PASS. Blender integration remains untested; no historical experiment was rerun. Evidence provenance and publication rights must be checked before release.
